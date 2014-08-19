@@ -21,11 +21,12 @@
 ## Github
 
 What [Github](https://github.com/) gives you:
+
 1. Source Control (duh)
-1. Private repositories
-1. Issue Tracking
-1. Wiki
-1. Gists (small, shareable snippets of code)
+2. Private repositories
+3. Issue Tracking
+4. Wiki
+5. Gists (small, shareable snippets of code)
 
 [Bitbucket](https://bitbucket.org/) is another solid choice for hosted source code management however I prefer Github's auxiliary tools (see above) better. 
 
