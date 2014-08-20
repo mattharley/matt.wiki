@@ -7,15 +7,16 @@ Xero doesn't import invoices that are already paid - only those unpaid or partia
 1. Export from Freshbook: MyAccount > Import & Export > Export Clients, Invoices, Staff and Timesheets > Invoices
 1. Get the CSV template from Xero: Accounts > Sales > Import > Download Template File
 1. Use the following mapping (Xero > Freshbooks):
- * ContactName <-> organization
- * InvoiceNumber <-> invoice_number
- * InvoiceDate <-> create_date
- * DueDate <-> date_paid
- * Description <-> (You'll have to fill this in yourself :-1:)
- * Quantity <-> 1
- * UnitAmount <-> amount
- * AccountCode <-> 200 (which is sales)
- * TaxType <-> GST on Income
+ * ContactName : organization
+ * InvoiceNumber : invoice_number
+ * InvoiceDate : create_date
+ * DueDate : date_paid
+ * Description : (You'll have to fill this in yourself)
+ * Quantity : 1
+ * UnitAmount : amount
+ * AccountCode : 200 (which is sales)
+ * TaxType :+1:  GST on Income
+1. You'll then need to go through and manually record a payment for each invoice!
 
 References:
 
