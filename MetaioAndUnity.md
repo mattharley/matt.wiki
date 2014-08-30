@@ -46,7 +46,8 @@ https://dev.metaio.com/webinars/unity-advance-interactions-with-the-metaio-sdk/
 Creating a menu in Unity (starting from the example).
 * For testing - you can either press the play button on the Unity GUI or use the desktop build option (File > Build Settings > PC, Mac, Linux Standalone)
 * Can't use HTML to create menus!! (bummer)
-* 
+* http://docs.unity3d.com/Manual/gui-Basics.html
+* Declaring a ```GUIStyle``` creates a panel in the Unity Inspector which you can edit. (e.g. ```public GUIStyle TutorialHelloWorldPreview;```). To find this panel in Unity, go to the Hierarchy panel (left of screen) and select "GUI" - as opposed to "Main Camera" 
 
 ## Debugging
 http://unitygems.com/debugging-game-monodevelop/
