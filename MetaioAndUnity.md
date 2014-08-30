@@ -37,6 +37,7 @@ https://dev.metaio.com/storage-folder/getting-started/unity3d/creating-new-ar-ap
 ### Advanced Tutorial
 http://dev.metaio.com/webinars/metaio-sdk-unity-advanced/
 http://dev.metaio.com/webinars/metaio-sdk-unity-advanced-ii/
+https://dev.metaio.com/webinars/unity-advance-interactions-with-the-metaio-sdk/
 
 ## Free Models for Unity
 * http://tf3dm.com/3d-models/
