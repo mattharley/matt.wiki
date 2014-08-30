@@ -34,10 +34,19 @@ https://dev.metaio.com/storage-folder/getting-started/unity3d/creating-new-ar-ap
   * CoreImage.framework 
 7. You should be all good to go. Hit build and run!
 
-### Advanced Tutorial
+### Advanced Tutorials
 http://dev.metaio.com/webinars/metaio-sdk-unity-advanced/
 http://dev.metaio.com/webinars/metaio-sdk-unity-advanced-ii/
 https://dev.metaio.com/webinars/unity-advance-interactions-with-the-metaio-sdk/
 
 ## Free Models for Unity
 * http://tf3dm.com/3d-models/
+
+## Main Menu
+Creating a menu in Unity (starting from the example).
+* For testing - you can either press the play button on the Unity GUI or use the desktop build option (File > Build Settings > PC, Mac, Linux Standalone)
+* Can't use HTML to create menus!! (bummer)
+* 
+
+## Debugging
+http://unitygems.com/debugging-game-monodevelop/
