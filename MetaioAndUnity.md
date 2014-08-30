@@ -48,6 +48,9 @@ Creating a menu in Unity (starting from the example).
 * Can't use HTML to create menus!! (bummer)
 * http://docs.unity3d.com/Manual/gui-Basics.html
 * Declaring a ```GUIStyle``` creates a panel in the Unity Inspector which you can edit. (e.g. ```public GUIStyle TutorialHelloWorldPreview;```). To find this panel in Unity, go to the Hierarchy panel (left of screen) and select "GUI" - as opposed to "Main Camera" 
+* Changing the main menu text colour: Headline Text Style > Normal > Text Color
+* Changing the icon for each tutorial. I went to Tutorial Hello World Preview > Normal > Background and drag and dropped the image file from Assets down the bottom in the Project pane
+* You can move objects around by changed the values given in the ```Rect(left, top, width, height)``` constructor
 
 ## Debugging
 http://unitygems.com/debugging-game-monodevelop/
