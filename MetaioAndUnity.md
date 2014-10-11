@@ -52,5 +52,10 @@ Creating a menu in Unity (starting from the example).
 * Changing the icon for each tutorial. I went to Tutorial Hello World Preview > Normal > Background and drag and dropped the image file from Assets down the bottom in the Project pane
 * You can move objects around by changed the values given in the ```Rect(left, top, width, height)``` constructor in ```MainMenu.cs```
 
+## Adding Levels To A Build
+* If you trying to open a level and get the error: ```Level couldn't be loaded because it has not been added to the build settings```, you need to add the level to the build settings (obviously). But how?
+* Open the level under Project -> Assets and locate the .unity file (it has the Unity icon)
+* Open File -> Build Settings and drag the unity file icon into the Scenes In Build panel
+
 ## Debugging
 http://unitygems.com/debugging-game-monodevelop/
