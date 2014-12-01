@@ -7,6 +7,7 @@
 ## Software Engineering
 
 * [Software Development Life Cycle](SDLC)
+* [Education](SoftwareEducation)
 * [Javascript](Javascript)
 
 ## Augmented Reality
