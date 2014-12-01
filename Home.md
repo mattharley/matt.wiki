@@ -6,8 +6,8 @@
 
 ## Software Engineering
 
-[Software Development Life Cycle](SDLC)
-[Javascript](Javascript)
+* [Software Development Life Cycle](SDLC)
+* [Javascript](Javascript)
 
 ## Augmented Reality
 
