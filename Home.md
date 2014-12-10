@@ -3,6 +3,7 @@
 ## Django & Heroku
 
 * Copying production database to test database with [pgbackups](pgbackups)
+* [Rebuilding](HerokuRebuild) your Heroku app
 
 ## Software Engineering
 
