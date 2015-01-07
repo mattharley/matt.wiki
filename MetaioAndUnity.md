@@ -34,8 +34,12 @@ https://dev.metaio.com/storage-folder/getting-started/unity3d/creating-new-ar-ap
   * CoreImage.framework 
 7. You should be all good to go. Hit build and run!
 
-### Advanced Tutorials
+### Advanced Tutorial I
 http://dev.metaio.com/webinars/metaio-sdk-unity-advanced/
+* What's different?
+  * There is [no default ARScene](http://helpdesk.metaio.com/questions/12127/import-sdk-to-unity3d-but-not-found-arscene) included in the SDK unity package. You'll need to start a new scene, add the `metaioSDK` and metaioTracker` prefabs and then save the scene (as ARScene if you like)
+
+### Other Advanced Tutorials
 http://dev.metaio.com/webinars/metaio-sdk-unity-advanced-ii/
 https://dev.metaio.com/webinars/unity-advance-interactions-with-the-metaio-sdk/
 
