@@ -61,5 +61,8 @@ Creating a menu in Unity (starting from the example).
 * Open the level under Project -> Assets and locate the .unity file (it has the Unity icon)
 * Open File -> Build Settings and drag the unity file icon into the Scenes In Build panel
 
+## Videos with Alpha layer
+* Make sure you rename the video file to include `*.alpha.*` in the filename. E.g. `myvideo.alpha.3g2`
+
 ## Debugging
 http://unitygems.com/debugging-game-monodevelop/
