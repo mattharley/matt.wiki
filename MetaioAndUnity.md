@@ -66,3 +66,15 @@ Creating a menu in Unity (starting from the example).
 
 ## Debugging
 http://unitygems.com/debugging-game-monodevelop/
+
+## Unpacking Metaio files from a split binary on Android (e.g. obb files)
+1. Get a list of all files in the StreamingAssets folder:
+```
+$ cd blah/UnityProject/Assets/StreamingAssets
+$ find . | grep -v 'meta'
+./MainMenu
+./MetaioSDKLicense.xml
+./TutorialContentTypes
+...
+```
+2. Remove the leading `.` to make the paths like this: `/MainMenu`
