@@ -1,20 +1,20 @@
 # Starting a new project
 
 1. New repository on Github: https://github.com/new
-1. New Virtual Environment: 
+2. New Virtual Environment: 
 ```
 mkvirtualenv {project}
 cdvirtualenv
 git clone https://github.com/mattharley/{project}.git
 cd {project}
 ```
-1. Install the essentials
+3. Install the essentials
 ```
 easy_install readline
 pip install Django south dj-database-url dj-static django-debug-toolbar django-nose django-redis gunicorn ipdb ipython mock newrelic nose psycopg2 pytz python-dateutil redis requests static wsgiref
 pip freeze > requirements.txt
 ```
-1. Create our project and app
+4. Create our project and app
 ```
 django-admin startproject {project}_project
 django-admin startapp {project}
@@ -22,7 +22,7 @@ mv {project}_project {project}_project_parent
 mv {project}_project_parent/*
 rm -rf {project}_project_parent/
 ```
-1. Awesome Heroku Settings Template
+5. Awesome Heroku Settings Template
 ```
 # {project}_project/settings.py
 import sys
@@ -231,21 +231,21 @@ def exception_printer(sender, **kwargs):
 got_request_exception.connect(exception_printer)
 
 ```
-1. Set the secret key as an environment variable
+6. Set the secret key as an environment variable
 ```
 heroku config:set SECRET_KEY='{YOUR_SECRET_KEY}' $P
 # TODO: this should probably be a different secret key
 heroku config:set SECRET_KEY='{YOUR_SECRET_KEY}' $T
 echo -e "export SECRET_KEY='9)ex17e8tq96s38sw*dms_-_l%rwp34yfw&5e58g0ows__3x97'\n" >> .env
 ```
-1. Database setup
+7. Database setup
 ```
 createdb {project}
 createdb {project}-test
 chmod +x ./manage.py
 ./manage.py syncdb
 ```
-1. Django Static Files
+8. Django Static Files
 ```
 # {project}_project/wsgi.py
 import os
@@ -256,7 +256,7 @@ from dj_static import Cling
 application = Cling(get_wsgi_application())
 
 ```
-1. SMOKE TEST!
+9. Local test
 ```
 # server
 ./manage.py runserver
@@ -265,7 +265,7 @@ open http://127.0.0.1:8000/admin/
 # tests
 ./manage.py test
 ```
-1. New app on Heroku: 
+10. New app and test app on Heroku: 
 TODO: update to a [app.json](https://devcenter.heroku.com/articles/setting-up-apps-using-the-heroku-platform-api) file
 ```
 heroku create {project}
@@ -282,7 +282,7 @@ for addon in heroku-postgresql logentries:tryit newrelic:wayne pgbackups:auto-we
 # Procfile
 echo -e "web: newrelic-admin run-program gunicorn {project}_project.wsgi -w 4 --log-level DEBUG\n" > Procfile
 ```
-1. Push to Test Server
+11. Push to Test Server
 ```
 git add .
 git commit -m 'setup django project'
@@ -292,8 +292,9 @@ open http://{project}-test.herokuapp.com/admin/
 ```
 
 # Prerequesites
+1. https://www.apple.com/au/macbook-pro/
 1. http://brew.sh/
 1. `brew install python`
-1. https://toolbelt.heroku.com/
 1. https://virtualenvwrapper.readthedocs.org/en/latest/
+1. https://toolbelt.heroku.com/
 1. https://github.com/kennethreitz/autoenv
