@@ -10,21 +10,21 @@
 
 # Starting a new project
 
-1. New repository on Github: https://github.com/new
-2. New Virtual Environment: 
+* New repository on Github: https://github.com/new
+* New Virtual Environment: 
 ```
 mkvirtualenv {project}
 cdvirtualenv
 git clone https://github.com/mattharley/{project}.git
 cd {project}
 ```
-3. Install the essentials
+* Install the essentials
 ```
 easy_install readline
 pip install Django south dj-database-url dj-static django-debug-toolbar django-nose django-redis gunicorn ipdb ipython mock newrelic nose psycopg2 pytz python-dateutil redis requests static wsgiref
 pip freeze > requirements.txt
 ```
-4. Create our project and app
+* Create our project and app
 ```
 django-admin startproject {project}_project
 django-admin startapp {project}
@@ -32,7 +32,7 @@ mv {project}_project {project}_project_parent
 mv {project}_project_parent/*
 rm -rf {project}_project_parent/
 ```
-5. Awesome Heroku Settings Template
+* Awesome Heroku Settings Template
 ```
 # {project}_project/settings.py
 import sys
@@ -248,14 +248,14 @@ heroku config:set SECRET_KEY='{YOUR_SECRET_KEY}' $P
 heroku config:set SECRET_KEY='{YOUR_SECRET_KEY}' $T
 echo -e "export SECRET_KEY='9)ex17e8tq96s38sw*dms_-_l%rwp34yfw&5e58g0ows__3x97'\n" >> .env
 ```
-7. Database setup
+* Database setup
 ```
 createdb {project}
 createdb {project}-test
 chmod +x ./manage.py
 ./manage.py syncdb
 ```
-8. Django Static Files
+* Django Static Files
 ```
 # {project}_project/wsgi.py
 import os
@@ -266,16 +266,16 @@ from dj_static import Cling
 application = Cling(get_wsgi_application())
 
 ```
-9. Local test
+* Local test
 ```
 # server
 ./manage.py runserver
 open http://127.0.0.1:8000/admin/
 
-# tests
+* tests
 ./manage.py test
 ```
-10. New app and test app on Heroku: 
+* New app and test app on Heroku: 
 TODO: update to a [app.json](https://devcenter.heroku.com/articles/setting-up-apps-using-the-heroku-platform-api) file
 ```
 heroku create {project}
@@ -292,7 +292,7 @@ for addon in heroku-postgresql logentries:tryit newrelic:wayne pgbackups:auto-we
 # Procfile
 echo -e "web: newrelic-admin run-program gunicorn {project}_project.wsgi -w 4 --log-level DEBUG\n" > Procfile
 ```
-11. Push to Test Server
+* Push to Test Server
 ```
 git add .
 git commit -m 'setup django project'
