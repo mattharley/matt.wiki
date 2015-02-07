@@ -1,3 +1,13 @@
+# Prerequesites
+1. https://www.apple.com/au/macbook-pro/
+1. https://dashboard.heroku.com/
+1. https://github.com/
+1. http://brew.sh/
+1. `brew install python`
+1. https://virtualenvwrapper.readthedocs.org/en/latest/
+1. https://toolbelt.heroku.com/
+1. https://github.com/kennethreitz/autoenv
+
 # Starting a new project
 
 1. New repository on Github: https://github.com/new
@@ -290,11 +300,3 @@ git push heroku-test master
 heroku run "./manage.py syncdb && ./manage.py migrate" $T
 open http://{project}-test.herokuapp.com/admin/
 ```
-
-# Prerequesites
-1. https://www.apple.com/au/macbook-pro/
-1. http://brew.sh/
-1. `brew install python`
-1. https://virtualenvwrapper.readthedocs.org/en/latest/
-1. https://toolbelt.heroku.com/
-1. https://github.com/kennethreitz/autoenv
