@@ -279,7 +279,15 @@ cd {project}
 for addon in heroku-postgresql logentries:tryit newrelic:wayne pgbackups:auto-week rediscloud; do heroku addons:add $addon $T; done
 for addon in heroku-postgresql logentries:tryit newrelic:wayne pgbackups:auto-week rediscloud; do heroku addons:add $addon $P; done
 # Procfile
-echo -e "web: newrelic-admin run-program gunicorn mikastle.wsgi -w 4 --log-level DEBUG\n" > Procfile
+echo -e "web: newrelic-admin run-program gunicorn {project}_project.wsgi -w 4 --log-level DEBUG\n" > Procfile
+```
+1. Push to Test Server
+```
+git add .
+git commit -m 'setup django project'
+git push heroku-test master
+heroku run ./manage.py syncdb && ./manage.py migrate $T
+open http://127.0.0.1:8000/admin/
 ```
 
 # Prerequesites
