@@ -159,6 +159,7 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/1.7/howto/static-files/
 
+STATIC_ROOT = 'static/'
 STATIC_URL = '/static/'
 
 LOGGING = {
@@ -287,7 +288,7 @@ git add .
 git commit -m 'setup django project'
 git push heroku-test master
 heroku run ./manage.py syncdb && ./manage.py migrate $T
-open http://127.0.0.1:8000/admin/
+open http://{project}-test.herokuapp.com/admin/
 ```
 
 # Prerequesites
