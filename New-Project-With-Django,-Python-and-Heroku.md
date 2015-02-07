@@ -39,6 +39,211 @@ rm -rf {project}_project_parent/
 ```
 1. Awesome Heroku Settings Template
 ```
+# {project}_project/settings.py
+import sys
+import os
+import urlparse
+
+from django.core.exceptions import ImproperlyConfigured
+
+def get_env_variable(var_name, default=None):
+    """ Get the environment variable or return exception """
+    try:
+        return os.environ[var_name]
+    except KeyError:
+        if default is not None:
+            return default
+        else:
+            error_msg = "Set the %s environment variable" % var_name
+            raise ImproperlyConfigured(error_msg)
+
+PROJECT_PATH = os.path.abspath(os.path.dirname(__name__))
+
+
+# Quick-start development settings - unsuitable for production
+# See https://docs.djangoproject.com/en/1.7/howto/deployment/checklist/
+
+# SECURITY WARNING: keep the secret key used in production secret!
+SECRET_KEY = get_env_variable("SECRET_KEY", "")
+
+# SECURITY WARNING: don't run with debug turned on in production!
+DEBUG = bool(get_env_variable("DEBUG", False))
+if DEBUG:
+    DEBUG_TOOLBAR_PATCH_SETTINGS = True
+else:
+    DEBUG_TOOLBAR_PATCH_SETTINGS = False
+
+TEMPLATE_DEBUG = DEBUG
+
+ALLOWED_HOSTS = [
+    '127.0.0.1', 
+    'localhost',
+    '{project}.herokuapp.com',
+    '{project}-test.herokuapp.com',
+]
+
+
+# Application definition
+
+INSTALLED_APPS = (
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'django_nose',
+    '{project}',
+    'debug_toolbar',
+)
+
+MIDDLEWARE_CLASSES = (
+    'django.contrib.sessions.middleware.SessionMiddleware',
+    'django.middleware.common.CommonMiddleware',
+    'django.middleware.csrf.CsrfViewMiddleware',
+    'django.contrib.auth.middleware.AuthenticationMiddleware',
+    'django.contrib.auth.middleware.SessionAuthenticationMiddleware',
+    'django.contrib.messages.middleware.MessageMiddleware',
+    'django.middleware.clickjacking.XFrameOptionsMiddleware',
+)
+
+ROOT_URLCONF = '{project}_project.urls'
+
+WSGI_APPLICATION = '{project}_project.wsgi.application'
+
+
+# Database
+# https://docs.djangoproject.com/en/1.7/ref/settings/#databases
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': '{project}',
+        'USER': '',
+        'PASSWORD': '',
+        'HOST': 'localhost',
+        'PORT': '',
+    }
+}
+
+HEROKU = bool(os.environ.get('DATABASE_URL'))
+
+if HEROKU:
+    import dj_database_url
+    DATABASES['default'] = dj_database_url.config()
+    DATABASES['default']['ENGINE'] = 'django.db.backends.postgresql_psycopg2'
+    DEBUG_TOOLBAR_PATCH_SETTINGS = False
+
+CACHES = {
+    'default': {
+        'BACKEND': 'django.core.cache.backends.filebased.FileBasedCache',
+        'LOCATION': 'cache.sqlite',
+    },
+}
+
+redis_url = None
+
+if os.environ.get('REDISCLOUD_URL'):
+    redis_url = urlparse.urlparse(os.environ.get('REDISCLOUD_URL'))
+
+    CACHES = {
+        'default': {
+            "BACKEND": "redis_cache.cache.RedisCache",
+            'LOCATION': '{0.hostname}:{0.port}:0'.format(redis_url),
+            'OPTIONS': {
+                'PASSWORD': redis_url.password,
+                'CLIENT_CLASS': 'redis_cache.client.DefaultClient',
+            },
+        },
+    }
+
+# Internationalization
+# https://docs.djangoproject.com/en/1.7/topics/i18n/
+
+LANGUAGE_CODE = 'en-us'
+
+TIME_ZONE = 'UTC'
+
+USE_I18N = True
+
+USE_L10N = True
+
+USE_TZ = True
+
+
+# Static files (CSS, JavaScript, Images)
+# https://docs.djangoproject.com/en/1.7/howto/static-files/
+
+STATIC_URL = '/static/'
+
+LOGGING = {
+    'version': 1,
+    'disable_existing_loggers': False,
+    'filters': {
+        'require_debug_false': {
+            '()': 'django.utils.log.RequireDebugFalse'
+        }
+    },
+    'formatters': {
+        'verbose': {
+            'format': '[%(levelname)s] [%(module)s %(funcName)s] [p%(process)d t%(thread)d] %(message)s'
+        },
+        'simple': {
+            'format': '%(levelname)s %(message)s'
+        },
+    },
+    'handlers': {
+        'console': {
+            'level': 'DEBUG',
+            'class': 'logging.StreamHandler',
+            'stream': sys.stdout,
+            'formatter': 'verbose'
+        },
+        'mail_admins': {
+            'level': 'ERROR',
+            'filters': ['require_debug_false'],
+            'class': 'django.utils.log.AdminEmailHandler'
+        },
+        'null': {
+            'level': 'DEBUG',
+            'class':'django.utils.log.NullHandler',
+        },
+    },
+    'loggers': {
+        'django.db.backends': {
+            'handlers': ['null'],  # Quiet by default!
+            'propagate': False,
+            'level':'DEBUG',
+        },
+        'analytics': {
+            'handlers': ['console'],
+            'level': 'DEBUG',
+            'propagate': True,
+        },
+        '{project}': {
+            'handlers': ['console'],
+            'level': 'DEBUG',
+            'propogate': True,
+        },
+        'django.request': {
+            'handlers': ['console'],
+            'level': 'DEBUG',
+            'propogate': True,
+        }
+    },
+}
+
+from django.core.signals import got_request_exception
+import traceback
+import logging
+logger = logging.getLogger(__name__)
+
+
+def exception_printer(sender, **kwargs):
+    logger.error(''.join(traceback.format_exception(*sys.exc_info())))
+
+got_request_exception.connect(exception_printer)
+
 ```
 1. Set the secret key as an environment variable
 ```
