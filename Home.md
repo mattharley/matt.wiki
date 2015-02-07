@@ -4,7 +4,7 @@
 
 * Copying production database to test database with [pgbackups](pgbackups)
 * [Rebuilding](HerokuRebuild) your Heroku app
-* Starting a [new](NewProject) project
+* Starting a [new](New-Project-With-Django,-Python-and-Heroku) project with Django, Python and Heroku
 
 ## Software Engineering
 
