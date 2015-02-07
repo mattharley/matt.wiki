@@ -65,6 +65,15 @@ from dj_static import Cling
 application = Cling(get_wsgi_application())
 
 ```
+1. SMOKE TEST!
+```
+# server
+./manage.py runserver
+open http://127.0.0.1:8000/admin/
+
+# tests
+./manage.py test
+```
 # Prerequesites
 1. http://brew.sh/
 1. `brew install python`
