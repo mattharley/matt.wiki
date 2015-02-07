@@ -33,5 +33,6 @@ for addon in heroku-postgresql logentries:tryit newrelic:wayne pgbackups:auto-we
 # Prerequesites
 1. http://brew.sh/
 1. `brew install python`
+1. https://toolbelt.heroku.com/
 1. https://virtualenvwrapper.readthedocs.org/en/latest/
 1. https://github.com/kennethreitz/autoenv
