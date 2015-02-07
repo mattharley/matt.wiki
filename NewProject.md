@@ -21,7 +21,7 @@ heroku create {project}
 heroku create {project}-test
 git remote add heroku-test https://git.heroku.com/{project}-test.git
 # Switch debug on and also now we can refer to test at $T and production at $P
-echo -e "export DEBUG=True\nexport T='--app={project}-test'\nexport P='--app={project}'" > .env
+echo -e "export DEBUG=True\nexport T='--app={project}-test'\nexport P='--app={project}'\n" > .env
 # Activate the environment variables
 cd ..
 cd {project}
@@ -29,7 +29,42 @@ cd {project}
 for addon in heroku-postgresql logentries:tryit newrelic:wayne pgbackups:auto-week rediscloud; do heroku addons:add $addon $T; done
 for addon in heroku-postgresql logentries:tryit newrelic:wayne pgbackups:auto-week rediscloud; do heroku addons:add $addon $P; done
 ```
+1. Create our project and app
+```
+django-admin startproject {project}_project
+django-admin startapp {project}
+mv {project}_project {project}_project_parent
+mv {project}_project_parent/*
+rm -rf {project}_project_parent/
+```
+1. Awesome Heroku Settings Template
+```
+```
+1. Set the secret key as an environment variable
+```
+heroku config:set SECRET_KEY='{YOUR_SECRET_KEY}' $P
+# TODO: this should probably be a different secret key
+heroku config:set SECRET_KEY='{YOUR_SECRET_KEY}' $T
+echo -e "export SECRET_KEY='9)ex17e8tq96s38sw*dms_-_l%rwp34yfw&5e58g0ows__3x97'\n" >> .env
+```
+1. Database setup
+```
+createdb {project}
+createdb {project}-test
+chmod +x ./manage.py
+./manage.py syncdb
+```
+1. Django Static Files
+```
+# {project}_project/wsgi.py
+import os
+os.environ.setdefault("DJANGO_SETTINGS_MODULE", "{project}_project.settings")
 
+from django.core.wsgi import get_wsgi_application
+from dj_static import Cling
+application = Cling(get_wsgi_application())
+
+```
 # Prerequesites
 1. http://brew.sh/
 1. `brew install python`
