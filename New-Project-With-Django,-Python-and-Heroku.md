@@ -287,7 +287,7 @@ echo -e "web: newrelic-admin run-program gunicorn {project}_project.wsgi -w 4 --
 git add .
 git commit -m 'setup django project'
 git push heroku-test master
-heroku run ./manage.py syncdb && ./manage.py migrate $T
+heroku run "./manage.py syncdb && ./manage.py migrate" $T
 open http://{project}-test.herokuapp.com/admin/
 ```
 
