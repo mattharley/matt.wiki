@@ -11,6 +11,7 @@
 * [Software Development Life Cycle](SDLC)
 * [Education](SoftwareEducation)
 * [Javascript](Javascript)
+* [Text Editors](TextEditors)
 
 ## Augmented Reality
 
