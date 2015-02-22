@@ -1,3 +1,4 @@
 ## MongoDB
 ### [Schema Design for Time Series Data in MongoDB](http://blog.mongodb.org/post/65517193370/schema-design-for-time-series-data-in-mongodb)
 * [MongoDB Management Service](https://mms.mongodb.com/) (MMS). MMS helps users manage their MongoDB systems by providing monitoring, visualization and alerts on over 100 database metrics.
+* [Pentaho and MongoDB](http://www.pentaho.com/analytics-for-mongodb)
