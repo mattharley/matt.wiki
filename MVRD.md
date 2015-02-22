@@ -3,6 +3,8 @@
 * [MongoDB Management Service](https://mms.mongodb.com/) (MMS). MMS helps users manage their MongoDB systems by providing monitoring, visualization and alerts on over 100 database metrics.
 * [Pentaho and MongoDB](http://www.pentaho.com/analytics-for-mongodb)
 
-## InfluxDB
-* http://influxdb.com/
-* http://grafana.org/ - Visualisation (also for http://graphite.wikidot.com/)
+## [InfluxDB](http://influxdb.com/)
+* http://grafana.org/ - Visualisation (also for http://graphite.wikidot.com/ and http://opentsdb.net/)
+* [INFLUXDB AND GRAFANA HOWTO](http://www.philipotoole.com/influxdb-and-grafana-howto/)
+
+## [OpenTSDB](http://opentsdb.net/)
