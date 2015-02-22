@@ -6,6 +6,9 @@
 * [Rebuilding](HerokuRebuild) your Heroku app
 * Starting a [new](New-Project-With-Django,-Python-and-Heroku) project with Django, Python and Heroku
 
+## Data Management, Visualisation, Reporting, Dashboards
+* Generic Data [MVRD](MVRD)
+
 ## Software Engineering
 
 * [Software Development Life Cycle](SDLC)
