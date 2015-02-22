@@ -12,6 +12,7 @@
 
 # BI Software
 ## [Tableau](http://www.tableau.com/)
+## [Pentaho](http://www.pentaho.com/)
 
 # Graphing Software
 ## [Grafana](http://grafana.org/)
