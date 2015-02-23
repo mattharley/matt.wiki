@@ -18,3 +18,10 @@
 # Graphing Software
 ## [Grafana](http://grafana.org/)
 ## [Graphite](http://graphite.wikidot.com/)
+
+# Reporting Software
+
+## Django
+* https://github.com/burke-software/django-report-builder
+* https://github.com/juanpex/django-model-report
+* https://github.com/alex/django-filter
