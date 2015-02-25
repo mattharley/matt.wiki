@@ -14,6 +14,7 @@
 ## [Tableau](http://www.tableau.com/)
 ## [Pentaho](http://www.pentaho.com/)
 ## [Jaspersoft](https://www.jaspersoft.com/)
+## [Spotfire](http://spotfire.tibco.com/)
 
 # Graphing Software
 ## [Grafana](http://grafana.org/)
