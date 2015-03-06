@@ -14,6 +14,7 @@
 * [Software Development Life Cycle](SDLC)
 * [Education](SoftwareEducation)
 * [Javascript](Javascript)
+* [C++](CPlusPlus)
 * [Text Editors](TextEditors)
 
 ## Augmented Reality
