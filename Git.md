@@ -34,3 +34,13 @@ What [Github](https://github.com/) gives you:
 [Bitbucket](https://bitbucket.org/) is another solid choice for hosted source code management however I prefer Github's auxiliary tools (see above) better. 
 
 If you are thinking of hosting your own Git server behind your firewall. Don't. Unless you are a spy agency. 
+
+## Useful Scripts
+
+### Pretty Log Messages
+```
+git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
+
+# then use
+git lg
+```
