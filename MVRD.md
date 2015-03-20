@@ -20,6 +20,9 @@
 ## [Grafana](http://grafana.org/)
 ## [Graphite](http://graphite.wikidot.com/)
 
+## Django
+* http://ioam.github.io/holoviews/
+
 # Reporting Software
 
 ## Django
