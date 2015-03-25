@@ -1,0 +1,14 @@
+# Getting Started
+
+## Development Environment
+
+* Project/File/Folder explorer
+* Editor
+* Error/warnings
+* Debugging - settings breakpoints, stepping, blah
+* Log reading
+* Dependency Management
+* Compilation/Build
+* Execution - command line arguments, environment variables
+
+
