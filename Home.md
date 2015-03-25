@@ -11,7 +11,7 @@
 
 ## Software Engineering
 
-* [Getting Started](GettingStarter)
+* [Getting Started](GettingStarted)
 
 * [Software Development Life Cycle](SDLC)
 * [Education](SoftwareEducation)
