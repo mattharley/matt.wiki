@@ -6,6 +6,7 @@
 * Editor
 * Error/warnings
 * Debugging - settings breakpoints, stepping, blah
+* Testing
 * Log reading
 * Dependency Management
 * Compilation/Build
