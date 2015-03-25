@@ -11,6 +11,8 @@
 
 ## Software Engineering
 
+* [Getting Started](GettingStarter)
+
 * [Software Development Life Cycle](SDLC)
 * [Education](SoftwareEducation)
 * [Javascript](Javascript)
