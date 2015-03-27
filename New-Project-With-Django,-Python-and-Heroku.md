@@ -36,6 +36,7 @@ rm -rf ${PROJECT}_project_parent/
 ```
 heroku apps:create ${PROJECT}
 heroku apps:create ${PROJECT}-test
+git remote add heroku-test git@heroku.com:${PROJECT}-test.git
 ```
 5. Setup local environment variables
 ```
