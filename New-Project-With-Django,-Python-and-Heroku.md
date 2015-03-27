@@ -44,6 +44,7 @@ export PROJECT=${PROJECT}
 export SECRET_KEY='YOUR_SECRET_KEY'
 export T='--app=${PROJECT}-test'
 export P='--app=${PROJECT}'
+cd .. && cd ${PROJECT}
 ```
 * Awesome Heroku Settings Template
 ```
