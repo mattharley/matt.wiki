@@ -9,6 +9,12 @@
 1. https://github.com/kennethreitz/autoenv
 
 # Starting a new project
+* Create Heroku apps
+```
+heroku apps:create ${PROJECT}
+heroku apps:create ${PROJECT}-test
+git remote add heroku-test git@heroku.com:${PROJECT}-test.git
+```
 
 * New repository on Github: https://github.com/new
 * New Virtual Environment: 
@@ -31,12 +37,6 @@ django-admin startapp ${PROJECT}
 mv ${PROJECT}_project ${PROJECT}_project_parent
 mv ${PROJECT}_project_parent/* .
 rm -rf ${PROJECT}_project_parent/
-```
-* Create Heroku apps
-```
-heroku apps:create ${PROJECT}
-heroku apps:create ${PROJECT}-test
-git remote add heroku-test git@heroku.com:${PROJECT}-test.git
 ```
 5. Setup local environment variables
 ```
