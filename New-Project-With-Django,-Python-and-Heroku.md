@@ -40,11 +40,18 @@ heroku apps:create ${PROJECT}-test
 git remote add heroku-test git@heroku.com:${PROJECT}-test.git
 ```
 * setup local environment variables
+```
+# .env
+# Switch debug on and also now we can refer to test at $T and production at $P
 export DEBUG=True
 export PROJECT=${PROJECT}
 export T='--app='${PROJECT}'-test'
 export P='--app='${PROJECT}
+```
+* Activate environment variables
+```
 cd .. && cd ${PROJECT}
+```
 
 * Awesome Heroku Settings Template
 ```
@@ -257,10 +264,11 @@ got_request_exception.connect(exception_printer)
 ```
 6. Set the secret key as an environment variable
 ```
-heroku config:set SECRET_KEY='{YOUR_SECRET_KEY}' $P
+echo -e "export SECRET_KEY=${YOUR_SECRET_KEY}\n" >> .env
+cd .. && cd ${OR
+heroku config:set SECRET_KEY=${YOUR_SECRET_KEY} $P
 # TODO: this should probably be a different secret key
-heroku config:set SECRET_KEY='{YOUR_SECRET_KEY}' $T
-echo -e "export SECRET_KEY='9)ex17e8tq96s38sw*dms_-_l%rwp34yfw&5e58g0ows__3x97'\n" >> .env
+heroku config:set SECRET_KEY=${YOUR_SECRET_KEY} $T
 ```
 * Database setup
 ```
@@ -292,10 +300,6 @@ open http://127.0.0.1:8000/admin/
 * Test app on Heroku: 
 TODO: update to a [app.json](https://devcenter.heroku.com/articles/setting-up-apps-using-the-heroku-platform-api) file
 ```
-# Switch debug on and also now we can refer to test at $T and production at $P
-echo -e "export DEBUG=True\nexport T='--app='${PROJECT}'-test'\nexport P='--app='${PROJECT}\n" > .env
-# Activate the environment variables
-cd .. && cd ${PROJECT}
 # Essential Addons
 for addon in heroku-postgresql logentries:tryit newrelic:wayne rediscloud; do heroku addons:add $addon $T; done
 for addon in heroku-postgresql logentries:tryit newrelic:wayne rediscloud; do heroku addons:add $addon $P; done
