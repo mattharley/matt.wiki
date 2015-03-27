@@ -29,7 +29,7 @@ pip freeze > requirements.txt
 django-admin startproject ${PROJECT}_project
 django-admin startapp ${PROJECT}
 mv ${PROJECT}_project ${PROJECT}_project_parent
-mv ${PROJECT}_project_parent/*
+mv ${PROJECT}_project_parent/* .
 rm -rf ${PROJECT}_project_parent/
 ```
 * Awesome Heroku Settings Template
