@@ -301,10 +301,10 @@ echo -e "export DEBUG=True\nexport T='--app=${PROJECT}-test'\nexport P='--app=${
 cd ..
 cd ${PROJECT}
 # Essential Addons
-for addon in heroku-postgresql logentries:tryit newrelic:wayne pgbackups:auto-week rediscloud; do heroku addons:add $addon $T; done
-for addon in heroku-postgresql logentries:tryit newrelic:wayne pgbackups:auto-week rediscloud; do heroku addons:add $addon $P; done
+for addon in heroku-postgresql logentries:tryit newrelic:wayne rediscloud; do heroku addons:add $addon $T; done
+for addon in heroku-postgresql logentries:tryit newrelic:wayne rediscloud; do heroku addons:add $addon $P; done
 # Procfile
-echo -e "web: newrelic-admin run-program gunicorn ${PROJECT}_project.wsgi -w 4 --log-level DEBUG\n" > Procfile
+echo -e "web: newrelic-admin run-program gunicorn "${PROJECT}"_project.wsgi -w 4 --log-level DEBUG\n" > Procfile
 ```
 * Push to Test Server
 ```
