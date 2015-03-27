@@ -37,6 +37,14 @@ rm -rf ${PROJECT}_project_parent/
 heroku apps:create ${PROJECT}
 heroku apps:create ${PROJECT}-test
 ```
+5. Setup local environment variables
+```
+export DEBUG=True
+export PROJECT=${PROJECT}
+export SECRET_KEY='YOUR_SECRET_KEY'
+export T='--app=${PROJECT}-test'
+export P='--app=${PROJECT}'
+```
 * Awesome Heroku Settings Template
 ```
 # ${PROJECT}_project/settings.py
