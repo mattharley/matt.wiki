@@ -32,6 +32,11 @@ mv ${PROJECT}_project ${PROJECT}_project_parent
 mv ${PROJECT}_project_parent/* .
 rm -rf ${PROJECT}_project_parent/
 ```
+* Create Heroku apps
+```
+heroku apps:create ${PROJECT}
+heroku apps:create ${PROJECT}-test
+```
 * Awesome Heroku Settings Template
 ```
 # ${PROJECT}_project/settings.py
