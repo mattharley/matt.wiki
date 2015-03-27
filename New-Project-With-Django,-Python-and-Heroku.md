@@ -9,13 +9,6 @@
 1. https://github.com/kennethreitz/autoenv
 
 # Starting a new project
-* Create Heroku apps
-```
-heroku apps:create ${PROJECT}
-heroku apps:create ${PROJECT}-test
-git remote add heroku-test git@heroku.com:${PROJECT}-test.git
-```
-
 * New repository on Github: https://github.com/new
 * New Virtual Environment: 
 ```
@@ -30,6 +23,7 @@ easy_install readline
 pip install Django south dj-database-url dj-static django-debug-toolbar django-nose django-redis gunicorn ipdb ipython mock newrelic nose psycopg2 pytz python-dateutil redis requests static wsgiref
 pip freeze > requirements.txt
 ```
+
 * Create our project and app
 ```
 django-admin startproject ${PROJECT}_project
@@ -38,15 +32,14 @@ mv ${PROJECT}_project ${PROJECT}_project_parent
 mv ${PROJECT}_project_parent/* .
 rm -rf ${PROJECT}_project_parent/
 ```
-5. Setup local environment variables
+
+* Create Heroku apps
 ```
-export DEBUG=True
-export PROJECT=${PROJECT}
-export SECRET_KEY='YOUR_SECRET_KEY'
-export T='--app=${PROJECT}-test'
-export P='--app=${PROJECT}'
-cd .. && cd ${PROJECT}
+heroku apps:create ${PROJECT}
+heroku apps:create ${PROJECT}-test
+git remote add heroku-test git@heroku.com:${PROJECT}-test.git
 ```
+
 * Awesome Heroku Settings Template
 ```
 # ${PROJECT}_project/settings.py
