@@ -13,10 +13,10 @@
 * New repository on Github: https://github.com/new
 * New Virtual Environment: 
 ```
-mkvirtualenv {project}
+mkvirtualenv ${PROJECT}
 cdvirtualenv
-git clone https://github.com/mattharley/{project}.git
-cd {project}
+git clone https://github.com/mattharley/${PROJECT}.git
+cd ${PROJECT}
 ```
 * Install the essentials
 ```
@@ -26,15 +26,15 @@ pip freeze > requirements.txt
 ```
 * Create our project and app
 ```
-django-admin startproject {project}_project
-django-admin startapp {project}
-mv {project}_project {project}_project_parent
-mv {project}_project_parent/*
-rm -rf {project}_project_parent/
+django-admin startproject ${PROJECT}_project
+django-admin startapp ${PROJECT}
+mv ${PROJECT}_project ${PROJECT}_project_parent
+mv ${PROJECT}_project_parent/*
+rm -rf ${PROJECT}_project_parent/
 ```
 * Awesome Heroku Settings Template
 ```
-# {project}_project/settings.py
+# ${PROJECT}_project/settings.py
 import sys
 import os
 import urlparse
@@ -73,8 +73,8 @@ TEMPLATE_DEBUG = DEBUG
 ALLOWED_HOSTS = [
     '127.0.0.1', 
     'localhost',
-    '{project}.herokuapp.com',
-    '{project}-test.herokuapp.com',
+    '${PROJECT}.herokuapp.com',
+    '${PROJECT}-test.herokuapp.com',
 ]
 
 
@@ -88,7 +88,7 @@ INSTALLED_APPS = (
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'django_nose',
-    '{project}',
+    '${PROJECT}',
     'debug_toolbar',
 )
 
@@ -102,9 +102,9 @@ MIDDLEWARE_CLASSES = (
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 )
 
-ROOT_URLCONF = '{project}_project.urls'
+ROOT_URLCONF = '${PROJECT}_project.urls'
 
-WSGI_APPLICATION = '{project}_project.wsgi.application'
+WSGI_APPLICATION = '${PROJECT}_project.wsgi.application'
 
 
 # Database
@@ -113,7 +113,7 @@ WSGI_APPLICATION = '{project}_project.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
-        'NAME': '{project}',
+        'NAME': '${PROJECT}',
         'USER': '',
         'PASSWORD': '',
         'HOST': 'localhost',
@@ -216,7 +216,7 @@ LOGGING = {
             'level': 'DEBUG',
             'propagate': True,
         },
-        '{project}': {
+        '${PROJECT}': {
             'handlers': ['console'],
             'level': 'DEBUG',
             'propogate': True,
@@ -250,16 +250,16 @@ echo -e "export SECRET_KEY='9)ex17e8tq96s38sw*dms_-_l%rwp34yfw&5e58g0ows__3x97'\
 ```
 * Database setup
 ```
-createdb {project}
-createdb {project}-test
+createdb ${PROJECT}
+createdb ${PROJECT}-test
 chmod +x ./manage.py
 ./manage.py syncdb
 ```
 * Django Static Files
 ```
-# {project}_project/wsgi.py
+# ${PROJECT}_project/wsgi.py
 import os
-os.environ.setdefault("DJANGO_SETTINGS_MODULE", "{project}_project.settings")
+os.environ.setdefault("DJANGO_SETTINGS_MODULE", "${PROJECT}_project.settings")
 
 from django.core.wsgi import get_wsgi_application
 from dj_static import Cling
@@ -278,19 +278,19 @@ open http://127.0.0.1:8000/admin/
 * New app and test app on Heroku: 
 TODO: update to a [app.json](https://devcenter.heroku.com/articles/setting-up-apps-using-the-heroku-platform-api) file
 ```
-heroku create {project}
-heroku create {project}-test
-git remote add heroku-test https://git.heroku.com/{project}-test.git
+heroku create ${PROJECT}
+heroku create ${PROJECT}-test
+git remote add heroku-test https://git.heroku.com/${PROJECT}-test.git
 # Switch debug on and also now we can refer to test at $T and production at $P
-echo -e "export DEBUG=True\nexport T='--app={project}-test'\nexport P='--app={project}'\n" > .env
+echo -e "export DEBUG=True\nexport T='--app=${PROJECT}-test'\nexport P='--app=${PROJECT}'\n" > .env
 # Activate the environment variables
 cd ..
-cd {project}
+cd ${PROJECT}
 # Essential Addons
 for addon in heroku-postgresql logentries:tryit newrelic:wayne pgbackups:auto-week rediscloud; do heroku addons:add $addon $T; done
 for addon in heroku-postgresql logentries:tryit newrelic:wayne pgbackups:auto-week rediscloud; do heroku addons:add $addon $P; done
 # Procfile
-echo -e "web: newrelic-admin run-program gunicorn {project}_project.wsgi -w 4 --log-level DEBUG\n" > Procfile
+echo -e "web: newrelic-admin run-program gunicorn ${PROJECT}_project.wsgi -w 4 --log-level DEBUG\n" > Procfile
 ```
 * Push to Test Server
 ```
@@ -298,5 +298,5 @@ git add .
 git commit -m 'setup django project'
 git push heroku-test master
 heroku run "./manage.py syncdb && ./manage.py migrate" $T
-open http://{project}-test.herokuapp.com/admin/
+open http://${PROJECT}-test.herokuapp.com/admin/
 ```
