@@ -39,6 +39,12 @@ heroku apps:create ${PROJECT}
 heroku apps:create ${PROJECT}-test
 git remote add heroku-test git@heroku.com:${PROJECT}-test.git
 ```
+* setup local environment variables
+export DEBUG=True
+export PROJECT=${PROJECT}
+export T='--app='${PROJECT}'-test'
+export P='--app='${PROJECT}
+cd .. && cd ${PROJECT}
 
 * Awesome Heroku Settings Template
 ```
@@ -283,17 +289,13 @@ open http://127.0.0.1:8000/admin/
 * tests
 ./manage.py test
 ```
-* New app and test app on Heroku: 
+* Test app on Heroku: 
 TODO: update to a [app.json](https://devcenter.heroku.com/articles/setting-up-apps-using-the-heroku-platform-api) file
 ```
-heroku create ${PROJECT}
-heroku create ${PROJECT}-test
-git remote add heroku-test https://git.heroku.com/${PROJECT}-test.git
 # Switch debug on and also now we can refer to test at $T and production at $P
-echo -e "export DEBUG=True\nexport T='--app=${PROJECT}-test'\nexport P='--app=${PROJECT}'\n" > .env
+echo -e "export DEBUG=True\nexport T='--app='${PROJECT}'-test'\nexport P='--app='${PROJECT}\n" > .env
 # Activate the environment variables
-cd ..
-cd ${PROJECT}
+cd .. && cd ${PROJECT}
 # Essential Addons
 for addon in heroku-postgresql logentries:tryit newrelic:wayne rediscloud; do heroku addons:add $addon $T; done
 for addon in heroku-postgresql logentries:tryit newrelic:wayne rediscloud; do heroku addons:add $addon $P; done
