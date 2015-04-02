@@ -15,6 +15,9 @@ Otherwise add ` /Applications/Postgres.app/Contents/Versions/{version}/bin/` to 
 1. https://toolbelt.heroku.com/
 1. https://github.com/kennethreitz/autoenv
 
+# Assumptions
+`${PROJECT}` is the name of your project for all of the steps below
+
 # Starting a new project
 * New repository on Github: https://github.com/new
 * New Virtual Environment: 
