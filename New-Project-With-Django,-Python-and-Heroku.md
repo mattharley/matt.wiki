@@ -67,6 +67,9 @@ cd .. && cd ${PROJECT}
 ```
 
 * Awesome Heroku Settings Template
+First of all take the value of `SECRET_KEY` out of the original settings file - we don't want to check that into source control! Instead, we'll make it an environment variable (see below)
+
+Here's what your settings file should look like:
 ```
 # ${PROJECT}_project/settings.py
 import sys
