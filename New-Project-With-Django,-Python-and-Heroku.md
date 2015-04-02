@@ -4,6 +4,7 @@
 1. https://github.com/
 1. http://brew.sh/
 1. `brew install python`
+1. http://postgresapp.com/
 1. https://virtualenvwrapper.readthedocs.org/en/latest/
 1. https://toolbelt.heroku.com/
 1. https://github.com/kennethreitz/autoenv
