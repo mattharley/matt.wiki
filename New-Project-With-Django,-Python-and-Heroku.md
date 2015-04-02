@@ -37,6 +37,7 @@ django-admin startproject ${PROJECT}_project
 django-admin startapp ${PROJECT}
 ```
 * I prefer to have the directly laid out like this...
+```
 mv ${PROJECT}_project ${PROJECT}_project_parent
 mv ${PROJECT}_project_parent/* .
 rm -rf ${PROJECT}_project_parent/
