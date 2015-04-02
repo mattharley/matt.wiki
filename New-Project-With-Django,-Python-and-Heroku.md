@@ -1,6 +1,6 @@
 # Prerequesites
 1. https://www.apple.com/au/macbook-pro/
-1. https://dashboard.heroku.com/
+1. https://www.heroku.com/
 1. https://github.com/
 1. http://brew.sh/
 1. `brew install python`
