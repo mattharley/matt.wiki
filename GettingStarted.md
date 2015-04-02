@@ -2,7 +2,7 @@
 
 ## Development Environment
 
-* Project/File/Folder explorer
+* Project/File/Folder explorer - does it meet a certain standard
 * Editor
 * Error/warnings
 * Debugging - settings breakpoints, stepping, blah
@@ -12,6 +12,7 @@
 * Compilation/Build
 * Execution - command line arguments, environment variables
 * Source code management
+* Issue tracking
 
 
 
