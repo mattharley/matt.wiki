@@ -280,7 +280,7 @@ got_request_exception.connect(exception_printer)
 ```
 6. Set the secret key as an environment variable
 ```
-echo -e "export SECRET_KEY=${YOUR_SECRET_KEY}\n" >> .env
+echo -e "export SECRET_KEY='${YOUR_SECRET_KEY}'\n" >> .env
 cd .. && cd ${PROJECT}
 heroku config:set SECRET_KEY=${YOUR_SECRET_KEY} $P
 # TODO: this should probably be a different secret key
