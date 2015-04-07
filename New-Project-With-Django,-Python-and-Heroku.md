@@ -27,7 +27,7 @@ cdvirtualenv
 git clone https://github.com/mattharley/${PROJECT}.git
 cd ${PROJECT}
 ```
-* Install the essentials
+* Install the [essentials](Web App Development Essentials)
 ```
 easy_install readline
 pip install Django south dj-database-url dj-static django-debug-toolbar django-nose django-redis gunicorn ipdb ipython mock newrelic nose psycopg2 pytz python-dateutil redis requests static wsgiref
