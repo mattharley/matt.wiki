@@ -26,7 +26,8 @@
 [Metaio and Unity](MetaioAndUnity)
 
 ## Training
-[Git and Github](git)
+* [Git and Github](git)
+* [Online Courses](OnlineCourses)
 
 ## Business
 [Xero](xero)
