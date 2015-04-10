@@ -29,6 +29,7 @@ https://github.com/amanjain/heroku-buildpack-python-with-django-bower.git
 # ./bin/post_compile
 # install bower components
 ./manage.py bower_install
+```
 
 # Tell django where to find bower
 ```
