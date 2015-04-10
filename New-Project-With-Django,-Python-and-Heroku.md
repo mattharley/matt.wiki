@@ -28,6 +28,7 @@ git clone https://github.com/mattharley/${PROJECT}.git
 cd ${PROJECT}
 ```
 * Install the [essentials](Web App Development Essentials)
+TODO - update to [`whitenoise`](https://warehouse.python.org/project/whitenoise/) instead of `dj-static`
 ```
 easy_install readline
 pip install Django south dj-database-url dj-static django-debug-toolbar django-nose django-redis gunicorn ipdb ipython mock newrelic nose psycopg2 pytz python-dateutil redis requests static wsgiref
@@ -324,6 +325,8 @@ echo -e "web: newrelic-admin run-program gunicorn "${PROJECT}"_project.wsgi -w 4
 ```
 * Push to Test Server
 ```
+# Firstly enable DEBUG on the Test Server
+heroku config:set DEBUG=True $T
 git add .
 git commit -m 'setup django project'
 git push heroku-test master
