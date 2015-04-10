@@ -10,7 +10,9 @@ git commit -m "don't forget your requirements.txt!"
 ```
 
 ## Use a multi-buildpack
-`heroku config:set BUILDPACK_URL=https://github.com/ddollar/heroku-buildpack-multi.git`
+```
+heroku config:set BUILDPACK_URL=https://github.com/ddollar/heroku-buildpack-multi.git
+```
 
 ## Use the Node and Python buildpacks together
 ```
