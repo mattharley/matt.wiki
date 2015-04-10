@@ -14,19 +14,19 @@ git commit -m "don't forget your requirements.txt!"
 
 ## Use the Node and Python buildpacks together
 ```
-# /.buildpacks
+# ./.buildpacks
 https://github.com/heroku/heroku-buildpack-nodejs.git
 https://github.com/amanjain/heroku-buildpack-python-with-django-bower.git
 ```
 
 # Download bower using npm
 ```
-# /package.json
+# ./package.json
 {"private": true,"dependencies": {"bower": "1.4.1"}}
 ```
 # User django-bower to collect its assets
 ```
-# bin/post_compile
+# ./bin/post_compile
 # install bower components
 ./manage.py bower_install
 
