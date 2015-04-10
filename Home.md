@@ -5,6 +5,7 @@
 * Copying production database to test database with [pgbackups](pgbackups)
 * [Rebuilding](HerokuRebuild) your Heroku app
 * Starting a [new](New-Project-With-Django,-Python-and-Heroku) project with Django, Python and Heroku
+* Getting `npm`, `d3`, `nvd3`, `django-bower`, `django-bower-nvd3` and Heroku to [play nicely together](Django-nvd3-Heroku)
 
 ## Data Management, Visualisation, Reporting, Dashboards
 * Generic Data [MVRD](MVRD)
