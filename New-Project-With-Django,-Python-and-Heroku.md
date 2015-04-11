@@ -34,7 +34,7 @@ cd ${PROJECT}
 TODO - update to [`whitenoise`](https://warehouse.python.org/project/whitenoise/) instead of `dj-static`
 ```
 easy_install readline
-pip install Django south dj-database-url dj-static django-debug-toolbar django-nose django-redis gunicorn ipdb ipython mock newrelic nose psycopg2 pytz python-dateutil redis requests static wsgiref
+pip install Django dj-database-url dj-static django-debug-toolbar django-nose django-redis gunicorn ipdb ipython mock newrelic nose psycopg2 pytz python-dateutil redis requests static wsgiref
 pip freeze > requirements.txt
 ```
 
