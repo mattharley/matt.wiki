@@ -6,11 +6,14 @@
 1. `brew install python`
 1. http://postgresapp.com/
 Make sure you can run the Postgres executables:
+
 ```
 pg_config
 # ....
 ```
+
 Otherwise add ` /Applications/Postgres.app/Contents/Versions/{version}/bin/` to your path
+
 1. https://virtualenvwrapper.readthedocs.org/en/latest/
 1. https://toolbelt.heroku.com/
 1. https://github.com/kennethreitz/autoenv
