@@ -3,7 +3,7 @@
 1. https://www.heroku.com/
 1. https://github.com/
 1. http://brew.sh/
-1. `brew install python`
+1. Python 2.7: `brew install python`
 1. http://postgresapp.com/
 Make sure you can run the Postgres executables:
 
