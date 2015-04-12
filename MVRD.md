@@ -24,6 +24,7 @@
 * http://ioam.github.io/holoviews/
 ## [D3](http://d3js.org/)
 * [nvd3](http://nvd3.org/)
+## [chart.js](http://www.chartjs.org/)
 
 # Reporting Software
 
