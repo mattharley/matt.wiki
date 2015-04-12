@@ -26,6 +26,7 @@
 * [nvd3](http://nvd3.org/)
 ## [chart.js](http://www.chartjs.org/)
 ## [Google Charts](https://developers.google.com/chart/)
+## [chart.js](http://www.chartjs.org/)
 
 # Reporting Software
 
