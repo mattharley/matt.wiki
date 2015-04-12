@@ -22,6 +22,8 @@
 ## [Bokeh](https://github.com/bokeh/bokeh)
 ## Django
 * http://ioam.github.io/holoviews/
+## [D3](http://d3js.org/)
+* [nvd3](http://nvd3.org/)
 
 # Reporting Software
 
