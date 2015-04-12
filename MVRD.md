@@ -19,7 +19,7 @@
 # Graphing Software
 ## [Grafana](http://grafana.org/)
 ## [Graphite](http://graphite.wikidot.com/)
-
+## [Bokeh](https://github.com/bokeh/bokeh)
 ## Django
 * http://ioam.github.io/holoviews/
 
