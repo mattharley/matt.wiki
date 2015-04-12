@@ -28,6 +28,7 @@
 ## [chart.js](http://www.chartjs.org/)
 ## [Google Charts](https://developers.google.com/chart/)
 ## [chart.js](http://www.chartjs.org/)
+## [morris.js](http://morrisjs.github.io/morris.js/index.html)
 
 # Reporting Software
 
