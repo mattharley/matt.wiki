@@ -17,6 +17,7 @@
 ## [Spotfire](http://spotfire.tibco.com/)
 
 # Graphing Software
+* Javascript charting comparison: http://www.fusioncharts.com/javascript-charting-comparison/
 ## [Grafana](http://grafana.org/)
 ## [Graphite](http://graphite.wikidot.com/)
 ## [Bokeh](https://github.com/bokeh/bokeh)
