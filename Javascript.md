@@ -6,5 +6,6 @@
 
 ## Standard
 * [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript/blob/master/README.md)
+
 ## Reference
 * [Speaking Javascript](http://speakingjs.com/es5/index.html)
