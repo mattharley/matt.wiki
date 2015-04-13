@@ -13,6 +13,7 @@
 ## Software Engineering
 
 * [Getting Started](GettingStarted)
+* [Hackathons](Hackathon) in Perth
 
 * [Software Development Life Cycle](SDLC)
 * [Education](SoftwareEducation)
