@@ -18,17 +18,22 @@
 
 # Graphing Software
 * Javascript charting comparison: http://www.fusioncharts.com/javascript-charting-comparison/
+
 ## [Grafana](http://grafana.org/)
 ## [Graphite](http://graphite.wikidot.com/)
 ## [Bokeh](https://github.com/bokeh/bokeh)
 ## Django
 * http://ioam.github.io/holoviews/
+
 ## [D3](http://d3js.org/)
 * [nvd3](http://nvd3.org/)
+
 ## [chart.js](http://www.chartjs.org/)
 ## [Google Charts](https://developers.google.com/chart/)
 ## [chart.js](http://www.chartjs.org/)
 ## [morris.js](http://morrisjs.github.io/morris.js/index.html)
+## [Polychart](https://www.polychart.com/)
+* Affero GPL - i.e. only for internal use, can't use on SaaS offering
 
 # Reporting Software
 
