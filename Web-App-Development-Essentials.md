@@ -14,6 +14,8 @@ These are the tools that you absolutely must have and why
 | [gunicorn](http://gunicorn.org/) | Light-weight web server for Python | Much more light-weight than something like Apache, and integrates with Django & WSGI out of the box. Used for the Heroku platform as you need to install your own Web Server | Yes |
 | [ipdb](http://www.djm.org.uk/enhance-pdb-debugging-ipdb-ipython/) | Python's 'pdb' debug tool with additional IPython functionality | If you are used to using pdb then you don't necessarily need this, but it's recommended as a better version if pdb | No. However Anaconda does come with IPython |
 | [IPython](http://ipython.org/) | A powerful and versatile interactive Python interpreter | Just trust us. | Yes | [Mock](https://pypi.python.org/pypi/mock) | Allows you to 'mock' (stub) parts of your system to improve its testing capabilities | So that you can test your system more effectively with Unit Tests. (**Note** from Python 3.3 onwards, mock is included in the [standard Python library as unittest.mock](https://docs.python.org/3/library/unittest.mock.html#module-unittest.mock) | Yes |
+| [psycopg2](http://initd.org/psycopg/) | Python DB interface module for Postgres | Click uses postgreSQL by default, and this is the most popular Python iterface to Postgres. | Yes |
+| [pytz](http://pytz.sourceforge.net/) | Brings advanced timezone support to Python, allowing you to build apps using timezones without thinking too hard | Because timezones require thinking hard | Yes |
 
 
 ## Platforms, Architectures and Philosophies
