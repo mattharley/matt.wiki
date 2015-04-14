@@ -7,7 +7,7 @@ These are the tools that you absolutely must have and why
 |---------|----------------------|------------------------------------------|-----------------------|
 | Django  | Makes backend web development easy | Whaaaat? You don't know why? Just use it and find out... | Yes |
 | [dj-database-url](https://pypi.python.org/pypi/dj-database-url) | URL-encodes database connections | Small Django extension which allows you to set database connections in an application & platform agnostic way. (Note, if you want to take the next step, consider [django-environ](https://django-environ.readthedocs.org/en/latest/) ) | No |
-| [dj-static](http://www.kennethreitz.org/essays/introducing-dj-static) | Serves static media better than Django | A Django extension for serving static files simply and effectively. _Note: Possible upgrade to [whitenoise](https://warehouse.python.org/project/whitenoise/) | No |
+| [static](https://github.com/lukearno/static) and [dj-static](http://www.kennethreitz.org/essays/introducing-dj-static) | Serves static media better than Django | A Django extension for serving static files simply and effectively. _Note: Possible upgrade to [whitenoise](https://warehouse.python.org/project/whitenoise/) | No |
 | [django-debug-toolbar](https://github.com/django-debug-toolbar/django-debug-toolbar) | Debugging for Django | Because debugging. | No |
 | [nose](http://nose.readthedocs.org/en/latest/) and [django-nose](https://github.com/django-nose/django-nose) | A better testing framework for Python and Django | Because testing. | Yes |
 | redis and django-redis | Fast caching of your site | Redis is an advanced key-value-pair database which can be used as your [Django Cache storage](http://michal.karzynski.pl/blog/2013/07/14/using-redis-as-django-session-store-and-cache-backend/) to speed up your web application | Yes |
@@ -16,6 +16,8 @@ These are the tools that you absolutely must have and why
 | [IPython](http://ipython.org/) | A powerful and versatile interactive Python interpreter | Just trust us. | Yes | [Mock](https://pypi.python.org/pypi/mock) | Allows you to 'mock' (stub) parts of your system to improve its testing capabilities | So that you can test your system more effectively with Unit Tests. (**Note** from Python 3.3 onwards, mock is included in the [standard Python library as unittest.mock](https://docs.python.org/3/library/unittest.mock.html#module-unittest.mock) | Yes |
 | [psycopg2](http://initd.org/psycopg/) | Python DB interface module for Postgres | Click uses postgreSQL by default, and this is the most popular Python iterface to Postgres. | Yes |
 | [pytz](http://pytz.sourceforge.net/) | Brings advanced timezone support to Python, allowing you to build apps using timezones without thinking too hard | Because timezones require thinking hard | Yes |
+| [python-dateutil](https://dateutil.readthedocs.org/en/latest/) | Extensions to the standard python datetime module | Advanced date and time functions | Yes |
+| [requests](http://docs.python-requests.org/en/latest/) | Advanced handling of HTTP requests | Because no-one likes urllib2. Or possibly ever did. (Unless of course you like httplib2...)  | Yes |
 
 
 ## Platforms, Architectures and Philosophies
