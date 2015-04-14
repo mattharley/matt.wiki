@@ -30,6 +30,8 @@ cdvirtualenv
 git clone https://github.com/mattharley/${PROJECT}.git
 cd ${PROJECT}
 ```
+**Warning**: If you clone with https it is _very difficult_ to then switch over to an SSH connection!! If you intend to use SSH then clone with SSH...
+
 * Install the [essentials](Web App Development Essentials)
 TODO - update to [`whitenoise`](https://warehouse.python.org/project/whitenoise/) instead of `dj-static`
 ```
