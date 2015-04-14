@@ -33,7 +33,7 @@ cd ${PROJECT}
 * Install the [essentials](Web App Development Essentials)
 TODO - update to [`whitenoise`](https://warehouse.python.org/project/whitenoise/) instead of `dj-static`
 ```
-easy_install readline
+easy_install readline  # only for OSX?
 pip install Django dj-database-url dj-static django-debug-toolbar django-nose django-redis gunicorn ipdb ipython mock newrelic nose psycopg2 pytz python-dateutil redis requests static
 pip freeze > requirements.txt
 ```
