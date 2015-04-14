@@ -18,7 +18,8 @@ These are the tools that you absolutely must have and why
 | [pytz](http://pytz.sourceforge.net/) | Brings advanced timezone support to Python, allowing you to build apps using timezones without thinking too hard | Because timezones require thinking hard | Yes |
 | [python-dateutil](https://dateutil.readthedocs.org/en/latest/) | Extensions to the standard python datetime module | Advanced date and time functions | Yes |
 | [requests](http://docs.python-requests.org/en/latest/) | Advanced handling of HTTP requests | Because no-one likes urllib2. Or possibly ever did. (Unless of course you like httplib2...)  | Yes |
-
+| [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) | Manages python dependencies on a per-project basis | Allows you to run multiple project on the same OS instance independently of each other | No, but VirtualEnv is |
+| [AutoEnv](https://github.com/kennethreitz/autoenv) | Manipulate environment settings dependent on your folder location | Allows you to easily assign environment variables relevant only to your project | No |
 
 ## Platforms, Architectures and Philosophies
 
