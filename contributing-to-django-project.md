@@ -1,0 +1,3 @@
+# Contributing to a Django Project
+
+Richard is writing this...
