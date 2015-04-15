@@ -286,7 +286,7 @@ def exception_printer(sender, **kwargs):
 got_request_exception.connect(exception_printer)
 
 ```
-6. Set the secret key as an environment variable
+6. Set the secret key as an environment variable.
 ```
 echo -e "export SECRET_KEY='${YOUR_SECRET_KEY}'\n" >> .env
 cd .. && cd ${PROJECT}
@@ -294,6 +294,8 @@ heroku config:set SECRET_KEY=${YOUR_SECRET_KEY} $P
 # TODO: this should probably be a different secret key
 heroku config:set SECRET_KEY=${YOUR_SECRET_KEY} $T
 ```
+If you need to generate a temporary secret key for local dev (say you're joining a project which is already using a secret key on Heroku that you can't access), you can use [this tool](http://www.miniwebtool.com/django-secret-key-generator/). You can prefix it with something that reminds you that it is in fact a temporary key. Then just add it to your .env without pushing it up to heroku.
+
 * Database setup
 ```
 createdb ${PROJECT}
