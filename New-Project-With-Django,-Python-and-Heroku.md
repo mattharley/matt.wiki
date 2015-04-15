@@ -39,7 +39,7 @@ easy_install readline  # only for OSX?
 pip install Django dj-database-url dj-static django-debug-toolbar django-nose django-redis gunicorn ipdb ipython mock newrelic nose psycopg2 pytz python-dateutil redis requests static
 pip freeze > requirements.txt
 ```
-
+_Remember: This is in the PROJECT location(i.e. <YourProjects/ProjectVirtualEnv/ProjectName>)_  
 * Create our project and app
 ```
 django-admin startproject ${PROJECT}_project
@@ -58,7 +58,8 @@ heroku apps:create ${PROJECT}
 heroku apps:create ${PROJECT}-test
 git remote add heroku-test git@heroku.com:${PROJECT}-test.git
 ```
-* setup local environment variables
+* setup local environment variables  
+_Remember: This is in the PROJECT location(i.e. <YourProjects/ProjectVirtualEnv/ProjectName>)_
 ```
 # .env
 # Switch debug on and also now we can refer to test at $T and production at $P
