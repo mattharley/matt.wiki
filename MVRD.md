@@ -27,7 +27,9 @@
 
 ## [D3](http://d3js.org/)
 * [nvd3](http://nvd3.org/)
+* [c3](http://c3js.org/)
 
+## [rickshaw](http://code.shutterstock.com/rickshaw/)
 ## [chart.js](http://www.chartjs.org/)
 ## [Google Charts](https://developers.google.com/chart/)
 ## [chart.js](http://www.chartjs.org/)
