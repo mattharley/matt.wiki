@@ -58,7 +58,7 @@ heroku apps:create ${PROJECT}
 heroku apps:create ${PROJECT}-test
 git remote add heroku-test git@heroku.com:${PROJECT}-test.git
 ```
-* setup local environment variables  
+* setup local environment variables in your .env file (for autoenv)  
 _Remember: This is in the PROJECT location(i.e. \<YourProjects/ProjectVirtualEnv/ProjectName\>)_
 ```
 # .env
