@@ -161,8 +161,8 @@ DATABASES = {
         'NAME': '${PROJECT}',
         'USER': '',
         'PASSWORD': '',
-        'HOST': 'localhost',
-        'PORT': '',
+        'HOST': 'localhost',    # Note on Ubuntu the presence of these two lines can cause problems
+        'PORT': '',             # with passwordless logins. It's safe to remove them.
     }
 }
 
