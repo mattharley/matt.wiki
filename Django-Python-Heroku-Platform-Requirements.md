@@ -11,3 +11,5 @@ Make sure you have these installed...
 | virtualenvwrapper | To enable working on Virtual Environments | `pip install virtualenvwrapper` | same as OSX | |
 | Heroku Toolbelt | everything you need to get started using heroku | https://toolbelt.heroku.com/download/osx | https://toolbelt.heroku.com/debian | |
 | AutoEnv | Magic per-project shell environments | `pip install autoenv` | same as OSX | |
+| Update Command Line Tool (OSX only) | to install lxml| `xcode-select --install` | N/A | |
+| Install lxml2 (ubuntu only) | to install lxml | N/A | |
