@@ -24,7 +24,7 @@ Add a remote for your local repository
 #Setting up the .env file
 1. `cdvirtualenv`
 2. Make a new file named '.env'
-3. Add the following lines to it (run local):
+3. Add the following lines to it (local development environment setup):
 
 ```
 export DEBUG=True
