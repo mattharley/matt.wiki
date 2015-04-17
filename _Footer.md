@@ -4,7 +4,8 @@
 3. https://github.com/
 4. http://brew.sh/
 5. Python 2.7: `brew install python`
-6. Updated command line tool for Xcode 'xcode-select --install`
+6. (OSX) Updated command line tool for Xcode `xcode-select --install`
+  *(Ubuntu) `sudo apt-get install libxml2-dev libxslt1-dev`  
 7. http://postgresapp.com/ Make sure you can run the Postgres executables:
 
 ```
@@ -32,4 +33,5 @@ cd ${PROJECT}
 **Warning**: If you clone with https it is _very difficult_ to then switch over to an SSH connection!! If you intend to use SSH then clone with SSH...
 
 ```
-pip install -r requirements.txt
+Install the dependancies
+`pip install -r requirements.txt`
