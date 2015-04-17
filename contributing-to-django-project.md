@@ -1,24 +1,6 @@
 # Contributing to a Django Project
-# Prerequisites
-1. https://www.apple.com/au/macbook-pro/
-2. https://www.heroku.com/
-3. https://github.com/
-4. http://brew.sh/
-5. Python 2.7: `brew install python`
-6. (OSX) Updated command line tool for Xcode `xcode-select --install`
-  *(Ubuntu) `sudo apt-get install libxml2-dev libxslt1-dev`  
-7. http://postgresapp.com/ Make sure you can run the Postgres executables:
-
-```
-pg_config
-# ....
-```
-
-Otherwise add ` /Applications/Postgres.app/Contents/Versions/{version}/bin/` to your path
-
-1. https://virtualenvwrapper.readthedocs.org/en/latest/
-1. https://toolbelt.heroku.com/
-1. https://github.com/kennethreitz/autoenv
+Please configure all the prerequisites as listed on:
+https://github.com/mattharley/matt/wiki/Django-Python-Heroku-Platform-Requirements
 
 # Assumptions
 `${PROJECT}` is the name of your project for all of the steps below
