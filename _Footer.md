@@ -4,7 +4,8 @@
 3. https://github.com/
 4. http://brew.sh/
 5. Python 2.7: `brew install python`
-6. http://postgresapp.com/ Make sure you can run the Postgres executables:
+6. Updated command line tool for Xcode 'xcode-select --install`
+7. http://postgresapp.com/ Make sure you can run the Postgres executables:
 
 ```
 pg_config
@@ -25,9 +26,10 @@ Otherwise add ` /Applications/Postgres.app/Contents/Versions/{version}/bin/` to 
 ```
 mkvirtualenv ${PROJECT}
 cdvirtualenv
-git clone https://github.com/mattharley/${PROJECT}.git
+git clone git@github.com:mattharley/acs.git  //SSH
 cd ${PROJECT}
 ```
 **Warning**: If you clone with https it is _very difficult_ to then switch over to an SSH connection!! If you intend to use SSH then clone with SSH...
 
-
+```
+pip install -r requirements.txt
