@@ -32,5 +32,9 @@ cd ${PROJECT}
 ```
 **Warning**: If you clone with https it is _very difficult_ to then switch over to an SSH connection!! If you intend to use SSH then clone with SSH...
 
-Install the dependancies
+Install the project dependancies
 `pip install -r requirements.txt`
+
+Add a remote for your local repository
+git remote add heroku-test https://git.heroku.com/{PROJECT}-test.git
+
