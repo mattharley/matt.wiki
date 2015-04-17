@@ -36,5 +36,5 @@ Install the project dependancies
 `pip install -r requirements.txt`
 
 Add a remote for your local repository
-git remote add heroku-test https://git.heroku.com/{PROJECT}-test.git
+`git remote add heroku-test https://git.heroku.com/{PROJECT}-test.git`
 
