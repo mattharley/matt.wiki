@@ -21,3 +21,22 @@ Install the project dependancies
 Add a remote for your local repository
 `git remote add heroku-test https://git.heroku.com/{PROJECT}-test.git`
 
+#Setting up the .env file
+1. `cdvirtualenv`
+2. Make a new file named '.env'
+3. Add the following lines to it (run local):
+
+```
+export DEBUG=True
+export PROJECT=${PROJECT}
+```
+4. Activate the environment variables
+```
+cd .. && cd ${PROJECT}
+```
+5. Setup the secret key as an environment variable by adding the following line to the .env file
+```
+export SECRET_KEY='${YOUR_SECRET_KEY}'
+```
+To generate a secret key use [this tool](http://www.miniwebtool.com/django-secret-key-generator/). Please select a sensible prefix to differentiate between local and hosted keys i.e. "local-temp-key"
+
