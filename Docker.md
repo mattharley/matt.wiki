@@ -6,5 +6,11 @@ sudo apt-get update
 sudo apt-get install lxc-docker
 ```
 
+# Enable the Docker API
+```
+# Something like this...
+sudo su -c "echo \"DOCKER_OPTS='-H tcp://0.0.0.0:4243 -H unix:///var/run/docker.sock'\" >> /etc/default/docker"
+```
 # Credits
 * http://askubuntu.com/questions/472412/how-do-i-upgrade-docker
+* http://www.virtuallyghetto.com/2014/07/quick-tip-how-to-enable-docker-remote-api.html
