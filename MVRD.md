@@ -17,6 +17,7 @@
 ## [Spotfire](http://spotfire.tibco.com/)
 
 # Graphing Software
+* Wikipedia comparison: http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_frameworks
 * Javascript charting comparison: http://www.fusioncharts.com/javascript-charting-comparison/
 
 ## [Grafana](http://grafana.org/)
@@ -29,6 +30,7 @@
 * [nvd3](http://nvd3.org/)
 * [c3](http://c3js.org/)
 
+## [AMCharts](http://www.amcharts.com/javascript-charts/)
 ## [rickshaw](http://code.shutterstock.com/rickshaw/)
 ## [chart.js](http://www.chartjs.org/)
 ## [Google Charts](https://developers.google.com/chart/)
