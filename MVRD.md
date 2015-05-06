@@ -38,6 +38,7 @@
 ## [morris.js](http://morrisjs.github.io/morris.js/index.html)
 ## [Polychart](https://www.polychart.com/)
 * Affero GPL - i.e. only for internal use, can't use on SaaS offering
+
 ## [Visit](https://wci.llnl.gov/simulation/computer-codes/visit/)
 VisIt is an Open Source, interactive, scalable, visualization, animation and analysis tool. From Unix, Windows or Mac workstations, users can interactively visualize and analyze data ranging in scale from small (<101 core) desktop-sized projects to large (>105 core) leadership-class computing facility simulation campaigns. Users can quickly generate visualizations, animate them through time, manipulate them with a
 
