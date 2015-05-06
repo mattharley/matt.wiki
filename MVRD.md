@@ -38,6 +38,13 @@
 ## [morris.js](http://morrisjs.github.io/morris.js/index.html)
 ## [Polychart](https://www.polychart.com/)
 * Affero GPL - i.e. only for internal use, can't use on SaaS offering
+## [Visit](https://wci.llnl.gov/simulation/computer-codes/visit/)
+VisIt is an Open Source, interactive, scalable, visualization, animation and analysis tool. From Unix, Windows or Mac workstations, users can interactively visualize and analyze data ranging in scale from small (<101 core) desktop-sized projects to large (>105 core) leadership-class computing facility simulation campaigns. Users can quickly generate visualizations, animate them through time, manipulate them with a
+
+variety of operators and mathematical expressions, and save the resulting images and animations for presentations. VisIt contains a rich set of visualization features to enable users to view a wide variety of data including scalar and vector fields defined on two- and three-dimensional (2D and 3D) structured, adaptive and unstructured meshes. Owing to its customizeable plugin design, VisIt is capabable of visualizing data from over 120 different scientific data formats (see this partial list). [See a table of key features and a complete table of the tool's features.]
+## [ParaView](http://www.paraview.org/)
+ParaView is an open-source, multi-platform data analysis and visualization application. ParaView users can quickly build visualizations to analyze their data using qualitative and quantitative techniques. The data exploration can be done interactively in 3D or programmatically using ParaView’s batch processing capabilities.
+ParaView was developed to analyze extremely large datasets using distributed memory computing resources. It can be run on supercomputers to analyze datasets of petascale size as well as on laptops for smaller data, has become an integral tool in many national laboratories, universities and industry, and has won several awards related to high performance computation.
 
 # Reporting Software
 
@@ -45,3 +52,6 @@
 * https://github.com/burke-software/django-report-builder
 * https://github.com/juanpex/django-model-report
 * https://github.com/alex/django-filter
+
+# Useful Resources
+* http://www.slideshare.net/jamesontoole/visualizing-big-data
