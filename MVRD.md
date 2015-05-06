@@ -46,6 +46,13 @@ variety of operators and mathematical expressions, and save the resulting images
 ParaView is an open-source, multi-platform data analysis and visualization application. ParaView users can quickly build visualizations to analyze their data using qualitative and quantitative techniques. The data exploration can be done interactively in 3D or programmatically using ParaView’s batch processing capabilities.
 ParaView was developed to analyze extremely large datasets using distributed memory computing resources. It can be run on supercomputers to analyze datasets of petascale size as well as on laptops for smaller data, has become an integral tool in many national laboratories, universities and industry, and has won several awards related to high performance computation.
 
+## [Plotly.js](https://plot.ly/product/plotlyjs/)
+D3.js for scientific charting without web development skills.
+
+plotly.js has been developed over 2 years to make scientific graphing in the browser easy. You don't need prior web development skills to quickly start creating scientific, web-based charts.
+
+plotly.js uses the popular library D3.js for the underlying graphics, but all of the low-level work in drawing world-class scientific charts has already been done.
+
 # Reporting Software
 
 ## Django
