@@ -1,6 +1,10 @@
 
 ## Tips
-* Don't forget to open the docker and docker web interface ports on AWS EC2 and other PaaS!
+* Don't forget to open the docker port on AWS EC2 and other PaaS!
+* Use an ssh tunnel to access the web interface:
+```
+ssh -i ../auth/docker-test.pem -L 4243:localhost:4243 ubuntu@ec2-XX-XXXX-XX-XX.ap-southeast-2.compute.amazonaws.com
+```
 
 ## Enable web interface
 ```
@@ -11,6 +15,7 @@ sudo vi /etc/default/docker
 DOCKER_OPTS="-H tcp://0.0.0.0:4243 -H unix:///var/run/docker.sock --dns 8.8.8.8 --dns 8.8.4.4"
 ...
 
+# Open the ufw firewall. See above for a better way of doing things with ssh!
 sudo ufw allow 4243/tcp
 ```
 ## References
