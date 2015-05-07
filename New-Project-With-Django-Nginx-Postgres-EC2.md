@@ -10,6 +10,11 @@ ssh -i ../auth/docker-test.pem -L 4243:localhost:4243 ubuntu@ec2-XX-XXXX-XX-XX.a
 docker attach --sig-proxy=false NAME
 ```
 
+* Expose port 80 to the outside world:
+```
+docker run -p 80:80 ...
+```
+
 ## Enable web interface
 ```
 sudo vi /etc/default/docker
@@ -26,3 +31,4 @@ sudo ufw allow 4243/tcp
 * http://docs.docker.com/installation/ubuntulinux/
 * http://docs.docker.com/installation/mac/
 * http://stackoverflow.com/questions/20145717/how-to-detach-from-a-docker-container
+* http://stackoverflow.com/questions/25920723/why-does-docker-not-correctly-expose-my-port-when-using-p-but-works-with-p-80
