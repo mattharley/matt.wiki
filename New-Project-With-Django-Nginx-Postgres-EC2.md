@@ -5,6 +5,10 @@
 ```
 ssh -i ../auth/docker-test.pem -L 4243:localhost:4243 ubuntu@ec2-XX-XXXX-XX-XX.ap-southeast-2.compute.amazonaws.com
 ```
+* Attach to a docker container and still be able to detach using `CTRL`+`C`
+```
+docker attach --sig-proxy=false NAME
+```
 
 ## Enable web interface
 ```
@@ -21,3 +25,4 @@ sudo ufw allow 4243/tcp
 ## References
 * http://docs.docker.com/installation/ubuntulinux/
 * http://docs.docker.com/installation/mac/
+* http://stackoverflow.com/questions/20145717/how-to-detach-from-a-docker-container
