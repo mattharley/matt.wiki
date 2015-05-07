@@ -1,4 +1,7 @@
 
+## Tips
+* Don't forget to open the docker and docker web interface ports on AWS EC2 and other PaaS!
+
 ## Enable web interface
 ```
 sudo vi /etc/default/docker
