@@ -20,6 +20,11 @@ docker run -p 80:80 ...
 docker ps -a | awk '{print $1}' | xargs docker rm
 ```
 
+* Running a command in an existing container (which is running). E.g. installing an elastic search plugin
+```
+docker exec 164a38e940dc /elasticsearch/bin/plugin -i elasticsearch/marvel/latest
+```
+
 ## Enable web interface
 ```
 sudo vi /etc/default/docker
