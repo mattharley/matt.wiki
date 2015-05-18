@@ -15,6 +15,11 @@ docker attach --sig-proxy=false NAME
 docker run -p 80:80 ...
 ```
 
+* Delete old containers
+```
+docker ps -a | awk '{print $1}' | xargs docker rm
+```
+
 ## Enable web interface
 ```
 sudo vi /etc/default/docker
