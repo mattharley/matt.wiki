@@ -1,10 +1,27 @@
-# Docker on Ubuntu
+## Reducing an image size
 ```
-sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 36A1D7869245C8950F966E92D8576A8BA88D21E9
-sudo sh -c "echo deb https://get.docker.io/ubuntu docker main > /etc/apt/sources.list.d/docker.list"
-sudo apt-get update
-sudo apt-get install lxc-docker
+# from http://tuhrig.de/flatten-a-docker-container-or-image/
+docker export <CONTAINER ID> | docker import - some-image-name:latest
 ```
+
+* A Docker image can be saved to a tarball and loaded back again. This will preserve the history of the image.
+```
+# save the image to a tarball
+docker save <IMAGE NAME> > /home/save.tar
+ 
+# load it back
+docker load < /home/save.tar
+```
+
+* A Docker container can be exported to a tarball and imported back again. This will not preserve the history of the container.
+```
+# export the container to a tarball
+docker export <CONTAINER ID> > /home/export.tar
+ 
+# import it back
+cat /home/export.tar | docker import - some-name:latest
+```
+
 
 # Enable the Docker API
 ```
