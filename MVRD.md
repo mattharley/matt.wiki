@@ -20,6 +20,7 @@
 * Wikipedia comparison: http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_frameworks
 * Javascript charting comparison: http://www.fusioncharts.com/javascript-charting-comparison/
 * http://www.sitepoint.com/15-best-javascript-charting-libraries/
+* http://www.jsgraphs.com/
 
 ## [Grafana](http://grafana.org/)
 ## [Graphite](http://graphite.wikidot.com/)
