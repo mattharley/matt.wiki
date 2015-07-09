@@ -1,4 +1,6 @@
 # Version Controlled Database with Django
+- First install `django-reversion`: http://django-reversion.readthedocs.org/en/latest/
+- Stick this in your `models.py`
 
 ```
 from django.db import models
@@ -30,4 +32,29 @@ class BaseModel(models.Model):
 
     class Meta:
         abstract = True
+
+@reversion.register
+class MyModel(BaseModel):
+    stuff = models.CharField(max_length=255, unique=True)
+    # ...
 ```
+
+- and this in your admin.py
+```
+from django.contrib import admin
+
+import reversion
+
+from .models import MyModel
+
+class MyModelAdmin(reversion.VersionAdmin):
+    pass
+
+admin.site.register(MyModel, MyModelAdmin)
+```
+
+- and voila
+
+<img width="713" alt="screen shot 2015-07-09 at 3 22 15 pm" src="https://cloud.githubusercontent.com/assets/716276/8589952/50ee9228-264e-11e5-9c52-adc6b5eb202f.png">
+
+<img width="998" alt="screen shot 2015-07-09 at 3 22 26 pm" src="https://cloud.githubusercontent.com/assets/716276/8589953/511f16f0-264e-11e5-90fb-4a93f8445275.png">
