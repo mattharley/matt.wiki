@@ -35,5 +35,6 @@
 * [Online Courses](OnlineCourses)
 
 ## Business
+* [Setting up a company in Australia](SetupCompany)
 * [Xero](xero)
 * [R&D Tax Incentive](RandDTaxIncentive)
