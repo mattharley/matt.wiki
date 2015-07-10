@@ -1,3 +1,6 @@
+# DEPRECATED
+this github repository does a much better job at explaining things: https://github.com/etianen/django-herokuapp
+
 # Prerequesites
 1. https://www.apple.com/au/macbook-pro/
 1. https://www.heroku.com/
