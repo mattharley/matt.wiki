@@ -8,8 +8,7 @@
 * Starting a [project with Docker](New-Project-With-Django-Nginx-Postgres-EC2), Django, Nginx and Postgres on Amazon EC2.
 * Getting `npm`, `d3`, `nvd3`, `django-bower`, `django-bower-nvd3` and Heroku to [play nicely together](Django-nvd3-Heroku)
 * [Version controlled database](DjangoVersionControl) with Django
-## Data Management, Visualisation, Reporting, Dashboards
-* Generic Data [MVRD](MVRD)
+* Data Management, Visualisation, Reporting, Dashboards, Generic Data [MVRD](MVRD)
 
 ## Software Engineering
 
