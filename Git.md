@@ -7,6 +7,7 @@
 * You definitely want to setup [SSH keys](https://help.github.com/articles/generating-ssh-keys) for password-less access
 * Fix the [line endings issue](https://help.github.com/articles/dealing-with-line-endings) - you can thank me later!
 * Learn [Git branching](http://pcottle.github.io/learnGitBranching/?demo)
+* Guide to git [commit messages](https://vip.wordpress.com/documentation/commit-messages/) from Wordpress
 
 ## Tools
 
