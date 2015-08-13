@@ -31,6 +31,7 @@ sudo su -c "echo \"DOCKER_OPTS='-H tcp://0.0.0.0:4243 -H unix:///var/run/docker.
 
 # Resources 
 - [Docker Tips and Cheatsheet - JAKE ZIMMERMAN](http://blog.jez.io/2015/07/12/docker-tips-and-cheatsheet/)
+
 # Credits
 * http://askubuntu.com/questions/472412/how-do-i-upgrade-docker
 * http://www.virtuallyghetto.com/2014/07/quick-tip-how-to-enable-docker-remote-api.html
