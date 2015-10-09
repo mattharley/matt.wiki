@@ -52,3 +52,6 @@ See what's new [by checking the CHANGELOG][changelog].
 [queueutils]: https://boltons.readthedocs.org/en/latest/queueutils.html#module-boltons.queueutils
 [iterutils]: https://boltons.readthedocs.org/en/latest/iterutils.html#module-boltons.iterutils
 [tbutils]: https://boltons.readthedocs.org/en/latest/tbutils.html#module-boltons.tbutils
+
+# Others
+- ProgressBar - https://pypi.python.org/pypi/progressbar
