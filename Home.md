@@ -19,6 +19,7 @@
 * [Software Development Life Cycle](SDLC)
 * [Education](SoftwareEducation)
 * [Javascript](Javascript)
+* [Python](Python)
 * [C++](CPlusPlus)
 * [Text Editors](TextEditors)
 * [Web Development](WebDevelopment) with HTML/CSS/JS
