@@ -1,3 +1,7 @@
+# Logging and args
+- (from https://www.reddit.com/r/Python/comments/3nctlm/what_python_tools_should_i_be_using_on_every/)
+- http://gouge.readthedocs.org/en/latest/
+
 ```
 # My recommendation is argparse, it's usually more than powerful enough and comes with python. You can even pass in a list of arguments (default of None means that it uses sys.argv) so that you can automate testing of your command line arguments too.
 
