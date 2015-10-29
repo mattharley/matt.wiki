@@ -22,6 +22,11 @@
 * I enjoy [Gary Bernhardt's](https://twitter.com/garybernhardt) use and explanation of Git in his series of [screencasts](https://www.destroyallsoftware.com/screencasts). You should also check out some of his [other](https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript) [talks](https://www.destroyallsoftware.com/talks/useing-youre-types-good), they're hillariously amazing
 * For larger projects and larger teams, I recommend using the [Gitflow approach](http://nvie.com/posts/a-successful-git-branching-model/). Branches are your friend!
 * http://merrigrove.blogspot.com.au/2014/02/why-heck-is-git-so-hard-places-model-ok.html
+* http://stackoverflow.com/questions/2530060/can-you-explain-what-git-reset-does-in-plain-english/2530073#2530073
+* http://schacon.github.io/gitbook/1_the_git_object_model.html
+* http://eagain.net/articles/git-for-computer-scientists/
+* http://marklodato.github.io/visual-git-guide/index-en.html
+* https://people.gnome.org/~federico/news-2008-12.html
 
 ## Github
 
