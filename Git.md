@@ -27,6 +27,7 @@
 * http://eagain.net/articles/git-for-computer-scientists/
 * http://marklodato.github.io/visual-git-guide/index-en.html
 * https://people.gnome.org/~federico/news-2008-12.html
+* http://stevebennett.me/2012/02/24/10-things-i-hate-about-git/
 
 ## Github
 
