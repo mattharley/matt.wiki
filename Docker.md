@@ -31,6 +31,7 @@ sudo su -c "echo \"DOCKER_OPTS='-H tcp://0.0.0.0:4243 -H unix:///var/run/docker.
 
 # Resources 
 - [Docker Tips and Cheatsheet - JAKE ZIMMERMAN](http://blog.jez.io/2015/07/12/docker-tips-and-cheatsheet/)
+- http://merrigrove.blogspot.co.uk/2015/10/visualizing-docker-containers-and-images.html
 
 # Credits
 * http://askubuntu.com/questions/472412/how-do-i-upgrade-docker
