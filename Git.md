@@ -21,6 +21,7 @@
 * A great [transition talk](https://www.youtube.com/watch?v=ZDR433b0HJY) to more advanced Git fundamentals
 * I enjoy [Gary Bernhardt's](https://twitter.com/garybernhardt) use and explanation of Git in his series of [screencasts](https://www.destroyallsoftware.com/screencasts). You should also check out some of his [other](https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript) [talks](https://www.destroyallsoftware.com/talks/useing-youre-types-good), they're hillariously amazing
 * For larger projects and larger teams, I recommend using the [Gitflow approach](http://nvie.com/posts/a-successful-git-branching-model/). Branches are your friend!
+* http://merrigrove.blogspot.com.au/2014/02/why-heck-is-git-so-hard-places-model-ok.html
 
 ## Github
 
