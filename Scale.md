@@ -1,0 +1,1 @@
+- https://medium.com/notes-essays-cs183c-technology-enabled-blitzscalin/scaling-youtube-with-shishir-mehrotra-class-13-notes-of-stanford-university-s-cs183c-db09ae761499
