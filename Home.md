@@ -37,5 +37,5 @@
 
 ## Business
 * [Setting up a company in Australia](SetupCompany)
-* [Xero](xero)
+* [Tax and Xero](xero)
 * [R&D Tax Incentive](RandDTaxIncentive)
