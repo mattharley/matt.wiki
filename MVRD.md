@@ -15,6 +15,9 @@
 ## [OpenTSDB](http://opentsdb.net/)
 
 # BI Software
+- http://www.gooddata.com/
+- http://www.cyfe.com/
+
 ## [Tableau](http://www.tableau.com/)
 ## [Pentaho](http://www.pentaho.com/)
 ## [Jaspersoft](https://www.jaspersoft.com/)
