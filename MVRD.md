@@ -36,6 +36,7 @@
 * http://ioam.github.io/holoviews/
 
 ## [D3](http://d3js.org/)
+* Tutorial: https://www.dashingd3js.com/table-of-contents
 * [nvd3](http://nvd3.org/)
 * [c3](http://c3js.org/)
 
