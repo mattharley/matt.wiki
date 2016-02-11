@@ -53,6 +53,9 @@ Apache License
 
 dc.js is a javascript charting library with native crossfilter support and allowing highly efficient exploration on large multi-dimensional dataset (inspired by crossfilter's demo). It leverages d3 engine to render charts in css friendly svg format. Charts rendered using dc.js are naturally data driven and reactive therefore providing instant feedback on user's interaction. The main objective of this project is to provide an easy yet powerful javascript library which can be utilized to perform data visualization and analysis in browser as well as on mobile device.
 
+## [d3fc.io](https://d3fc.io/)
+MIT License
+
 ## [Zing Chart](http://www.zingchart.com/)
 
 ## [Visit](https://wci.llnl.gov/simulation/computer-codes/visit/)
