@@ -38,7 +38,7 @@
 ## Talks
 * [Think like a nerd](https://drive.google.com/file/d/0B7DK9e-AKsqoLUszaU9lRnpEalU/view?usp=sharing)
 * [Scalable Code](https://drive.google.com/file/d/0B7DK9e-AKsqoWWpOR3hGaHJockk/view?usp=sharing)
-* [Coding Basics (with Python)[https://drive.google.com/file/d/0B7DK9e-AKsqoRnlGOFBhTnRzYW8/view?usp=sharing]
+* [Coding Basics \(with Python\)[https://drive.google.com/file/d/0B7DK9e-AKsqoRnlGOFBhTnRzYW8/view?usp=sharing]
 
 ## Business and Startups
 * [Perth Startup Calendar](PerthStartupCalendar)
