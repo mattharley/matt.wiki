@@ -3,6 +3,7 @@
 ## Learn
 * [Code Academy](http://www.codecademy.com/tracks/javascript)
 * [Code Avengers](http://www.codeavengers.com/javascript/)
+- https://psdtowp.net/learn-javascript.html
 
 ## Standard
 * [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript/blob/master/README.md)
