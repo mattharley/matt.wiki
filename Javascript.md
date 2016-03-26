@@ -9,6 +9,7 @@
 
 ## Best Practice
 * https://blog.risingstack.com/how-to-become-a-better-node-js-developer-in-2016/
+* https://www.toptal.com/javascript/writing-testable-code-in-javascript
 
 ## Reference
 * [Speaking Javascript](http://speakingjs.com/es5/index.html)
