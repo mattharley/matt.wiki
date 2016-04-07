@@ -76,6 +76,11 @@ plotly.js has been developed over 2 years to make scientific graphing in the bro
 
 plotly.js uses the popular library D3.js for the underlying graphics, but all of the low-level work in drawing world-class scientific charts has already been done.
 
+# Dashboards
+
+## Dashboardly
+https://dashboards.ly/
+
 # Reporting Software
 
 ## Django
