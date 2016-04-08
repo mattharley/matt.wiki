@@ -15,6 +15,7 @@
 ## [OpenTSDB](http://opentsdb.net/)
 
 # BI Software
+- https://github.com/airbnb/caravel - Python tool!
 - http://www.gooddata.com/
 - http://www.cyfe.com/
 
